@@ -1,0 +1,31 @@
+case,candidate_height,observed
+bound L,4,too early
+bound L,5,eligible
+bound L,6,eligible
+lower lock,4,scope mismatch
+remove lock,4,scope mismatch
+change sequence,4,scope mismatch
+different original,4,scope mismatch
+different successor,4,scope mismatch
+different split,4,scope mismatch
+A presented for L,5,scope mismatch
+A alone,5,different action
+retrofit old L,5,scope mismatch
+older copy unchanged,4,eligible
+separate valid authorisation,4,eligible
+all final,4,eligible
+wallet delay only,4,eligible
+height only in A,4,eligible
+height only in recovery metadata,4,eligible
+lock equals H,5,too early
+lock equals H,6,eligible
+input final flags 1 1,4,True
+input final flags 0 1,4,False
+input final flags 1 0,4,False
+input final flags 0 0,4,False
+time threshold,5,outside model
+target too high,5,outside model
+no sequence,5,outside model
+reorg at 4 after undo,4,none
+reorg at 5 without enforcement,5,recorded
+separately valid ordinary use of U,4,ordinary

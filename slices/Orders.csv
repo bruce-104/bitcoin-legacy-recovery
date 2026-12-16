@@ -1,0 +1,17 @@
+rule,first,second_try,delay_if_stale,first_D,first_fee,pending_D,pending_fee,verdict,rebuilt_D,rebuilt_fee,retry_height,outcome,D,fees,R,live,sponsor
+C,E2,7,0,10,0,75,5,stale allocation,65,15,7,rebuilt accepted,75,15,10,0,2
+C,E2,7,1,10,0,75,5,stale allocation,65,15,8,rebuilt accepted,75,15,10,0,2
+C,E2,8,0,10,0,75,5,stale allocation,65,15,8,rebuilt accepted,75,15,10,0,2
+C,E2,8,1,10,0,75,5,stale allocation,65,15,9,rebuilt accepted,75,15,10,0,2
+C,S2,7,0,75,5,10,0,stale allocation,0,10,7,rebuilt accepted,75,15,10,0,2
+C,S2,7,1,75,5,10,0,stale allocation,0,10,8,rebuilt accepted,75,15,10,0,2
+C,S2,8,0,75,5,10,0,stale allocation,0,10,8,rebuilt accepted,75,15,10,0,2
+C,S2,8,1,75,5,10,0,stale allocation,0,10,9,expired then separate settlement,75,5,20,0,1
+L,E2,7,0,0,10,75,5,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,E2,7,1,0,10,75,5,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,E2,8,0,0,10,75,5,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,E2,8,1,0,10,75,5,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,S2,7,0,75,5,0,10,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,S2,7,1,75,5,0,10,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,S2,8,0,75,5,0,10,ok,-,-,-,prepared accepted,75,15,10,0,2
+L,S2,8,1,75,5,0,10,ok,-,-,-,prepared accepted,75,15,10,0,2

@@ -1,0 +1,37 @@
+rule,original,selected,event,verdict,D,fees,R,live,sponsor
+C,claim,settle,old early settlement 8,invalid settlement,75,5,10,10,1
+C,claim,settle,old challenge 8,ok,75,15,10,0,2
+C,claim,settle,old settlement 9,consumed,75,15,10,0,2
+C,claim,settle,restore 7,ok,75,5,10,10,1
+C,claim,settle,selected early settlement 8,invalid settlement,75,5,10,10,1
+C,claim,settle,selected challenge 9,expired,75,5,10,10,1
+C,claim,settle,selected settlement 9,ok,75,5,20,0,1
+C,claim,settle,rewind S2 and retry E2,stale allocation,0,0,10,90,0
+C,claim,settle,opposite order,ok,75,15,10,0,2
+C,settle,claim,old early settlement 8,invalid settlement,75,5,10,10,1
+C,settle,claim,old challenge 9,expired,75,5,10,10,1
+C,settle,claim,old settlement 9,ok,75,5,20,0,1
+C,settle,claim,restore 7,ok,75,5,10,10,1
+C,settle,claim,selected early settlement 8,invalid settlement,75,5,10,10,1
+C,settle,claim,selected challenge 8,ok,75,15,10,0,2
+C,settle,claim,selected settlement 9,consumed,75,15,10,0,2
+C,settle,claim,rewind S2 and retry E2,stale allocation,0,0,10,90,0
+C,settle,claim,opposite order,ok,75,15,10,0,2
+L,claim,settle,old early settlement 8,invalid settlement,75,5,10,10,1
+L,claim,settle,old challenge 8,ok,75,15,10,0,2
+L,claim,settle,old settlement 9,consumed,75,15,10,0,2
+L,claim,settle,restore 7,ok,75,5,10,10,1
+L,claim,settle,selected early settlement 8,invalid settlement,75,5,10,10,1
+L,claim,settle,selected challenge 9,expired,75,5,10,10,1
+L,claim,settle,selected settlement 9,ok,75,5,20,0,1
+L,claim,settle,rewind S2 and retry E2,ok,0,10,10,80,1
+L,claim,settle,opposite order,ok,75,15,10,0,2
+L,settle,claim,old early settlement 8,invalid settlement,75,5,10,10,1
+L,settle,claim,old challenge 9,expired,75,5,10,10,1
+L,settle,claim,old settlement 9,ok,75,5,20,0,1
+L,settle,claim,restore 7,ok,75,5,10,10,1
+L,settle,claim,selected early settlement 8,invalid settlement,75,5,10,10,1
+L,settle,claim,selected challenge 8,ok,75,15,10,0,2
+L,settle,claim,selected settlement 9,consumed,75,15,10,0,2
+L,settle,claim,rewind S2 and retry E2,ok,0,10,10,80,1
+L,settle,claim,opposite order,ok,75,15,10,0,2

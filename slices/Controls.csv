@@ -1,0 +1,17 @@
+mode,control,result
+C,destination,wrong approval
+C,authority,wrong approval
+C,shifted interval,wrong lineage
+C,different expiry,wrong lineage
+C,prior settlement,consumed
+C,settle successor,invalid settlement
+C,wrong fee,stale allocation
+C,duplicate,consumed
+L,destination,wrong approval
+L,authority,wrong approval
+L,shifted interval,wrong lineage
+L,different expiry,wrong lineage
+L,prior settlement,consumed
+L,settle successor,invalid settlement
+L,wrong fee,stale allocation
+L,duplicate,consumed

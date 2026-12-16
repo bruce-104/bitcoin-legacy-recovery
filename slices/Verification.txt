@@ -1,0 +1,11 @@
+PASS Orders 16 rows
+PASS Reorg 36 rows
+PASS Controls 16 rows
+PASS All journal states agree with replay from numbered units
+PASS Owner / original fees / external settlement / live
+Both recovered 75 / 15 / 10 / 0
+Escrow settles instead 75 / 5 / 20 / 0
+PASS Saved CSVs reproduced
+PASS Independent allocation check for both orders and timing assumptions
+PASS Independent surviving-window and conservation checks
+PASS 9 distinct running histories match the original accounting model
