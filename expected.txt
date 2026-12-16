@@ -1,0 +1,26 @@
+PASS  ES8 draft §§9 and 19 arithmetic control. Fixed output required.
+Proposed multi-piece approval   |   Synthetic units
+Original value of U                     100
+Authorised aggregate payment to D up to  75
+Everything collected above 75 goes to transaction fees. No change is returned.
+Maximum transaction fee from U if all 100 are collected    25
+Transaction fee from U if 90 are collected                15
+I authorise collection of every eligible piece, even if its entire value goes to fees.
+Any external sponsor pays separately.
+
+PASS  R2 inventory 10+10+80, undo 10+90.
+Each line is a separate history or snapshot. Ufee excludes external sponsorship.
+                         gross    D Ufee    R live  ext left
+E2 then S2                 90   75   15   10    0    0    0
+   E2(10) pays D 10, fee 0   S2(80) pays D 65, fee 15
+S2 then E2                 90   75   15   10    0    0    0
+   S2(80) pays D 75, fee 5   E2(10) pays D 0, fee 10
+All three eligible        100   75   25    0    0    0    0
+Before reorg               80   75    5   10   10    1    0
+Remove first claim          0    0    0   10   90    0   75
+Replacement first          10   10    0   10   80    1   65
+Rebuilt                    90   75   15   10    0    2    0
+Keep first only            10   10    0   10   80    1   65
+Restore second             90   75   15   10    0    2    0
+PASS  Both orders, fee-only last claim, cap, duplicate rejection and reorg accounting.
+LIMIT  Mocked prior consent. Experimental allocation only. No Bitcoin validation.
